@@ -1,0 +1,6 @@
+{
+  "name": "MAHIR RETORIKA",
+  "description": "Media Pembelajaran Retorika, Public Speaking, Logika, Dialektika, Komunikasi Akademik, dan Filsafat Komunikasi untuk SMP IT UBK Cirebon oleh Jundi Abdul Syahid, S.Pd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
